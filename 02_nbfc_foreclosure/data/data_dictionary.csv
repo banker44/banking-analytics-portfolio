@@ -1,0 +1,54 @@
+Col_name,Description
+AGREEMENTID,Agreement ID of the loan account ( a customer can have multiple loans)
+AUTHORIZATIONDATE,Authorization date of the loan
+BALANCE_EXCESS,Balance of excess amount
+BALANCE_TENURE,Remaining tenure
+CITY,City of origination
+COMPLETED_TENURE,Completed tenure
+CURRENT_INTEREST_RATE,Current rate of interest on the loan. Renamed field (Old Name: CURRENT_ROI )
+CURRENT_INTEREST_RATE_MAX,Maximum value of the CURRENT ROI across transactions
+CURRENT_INTEREST_RATE_MIN,Minimum value of the CURRENT ROI across transactions
+CURRENT_INTEREST_RATE_CHANGES,Number of times the CURRENT ROI has changed
+CURRENT_TENOR,Current tenor of the loan
+CUSTOMERID,Unique Customer ID given to each customer
+DIFF_AUTH_INT_DATE,Difference between authorization and interest start date
+DIFF_CURRENT_INTEREST_RATE_MAX_MIN,Difference between the maximum and minimum interest rate per agreement
+DIFF_EMI_AMOUNT_MAX_MIN,Difference between maximum and minimum EMI AMOUNT
+DIFF_ORIGINAL_CURRENT_INTEREST_RATE,Difference in original ROI and current ROI (ORIGNAL_ROI - CURRENT_ROI)
+DIFF_ORIGINAL_CURRENT_TENOR,Difference in original and current tenor (ORIGNAL_TENOR - CURRENT_TENOR)
+DPD,Days past due
+DUEDAY,Next due date of the loan
+EMI_AMOUNT,Mode of the receipt amount 
+EMI_DUEAMT,EMI due amount
+EMI_OS_AMOUNT,EMI outstanding amount
+EMI_RECEIVED_AMT,EMI received amount
+EXCESS_ADJUSTED_AMT,Excess adjusted amount
+EXCESS_AVAILABLE,Excess received
+FOIR,Fixed obligation to income ratio (Value should range from 0-1 – Derived variable)
+INTEREST_START_DATE,Interest start date on the loan
+LAST_RECEIPT_AMOUNT,Last receipt amount
+LAST_RECEIPT_DATE,Last receipt date 
+LATEST_TRANSACTION_MONTH,"Month of last receipt date. In case account is Foreclosed, it will be month of Foreclosure"
+LOAN_AMT,Loan amount which was sanctioned
+MAX_EMI_AMOUNT,Maximum receipt amount
+MIN_EMI_AMOUNT,Minimum receipt amount
+MONTHOPENING,Month of opening
+NET_DISBURSED_AMT,Amount that was disbursed
+NET_LTV,Net Loan to Value ratio (Value ranges from 0-100 (in %) – Derived variable)
+NET_RECEIVABLE,Net receivable (EMI_DUEAMT - EMI_RECEIVED_AMT = EMI_OS_AMOUNT) + (EXCESS_AVAILABLE - EXCESS_ADJUSTED_AMT = BALANCE_EXCESS) = NET_RECEIVABLE)
+NUM_EMI_CHANGES,Number of different values in the receipts amount
+NUM_LOW_FREQ_TRANSACTIONS,Number of transactions done in less than 28 days
+ORIGNAL_INTEREST_RATE,Original rate of interest on the loan (when the loan was sanctioned). Renamed field (Old Name: ORIGNAL_ROI)
+ORIGNAL_TENOR,Original tenor of the loan (when the loan was sanctioned)
+OUTSTANDING_PRINCIPAL,Outstanding principal
+PAID_INTEREST,Paid interst
+PAID_PRINCIPAL,Paid principal
+PRE_EMI_DUEAMT,Pre EMI due amount for the loan
+PRE_EMI_OS_AMOUNT,Pre EMI Outstanding amount
+PRE_EMI_RECEIVED_AMT,Pre EMI that was received 
+PRODUCT,Loan product
+SCHEMEID,Scheme ID under which loan was given
+NPA_IN_LAST_MONTH,Whether NPA in last month
+NPA_IN_CURRENT_MONTH,Whether NPA in current month
+MOB,Internal code
+FORECLOSURE,Labelled Field

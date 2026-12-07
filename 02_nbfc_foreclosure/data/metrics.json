@@ -1,0 +1,152 @@
+{
+  "rows": 20012,
+  "foreclosure_rate": 0.08969618229062562,
+  "n_train": 13341,
+  "n_test": 6671,
+  "by_product": [
+    {
+      "product": "HL",
+      "rate": 0.2843,
+      "loans": 3482,
+      "foreclosed": 990
+    },
+    {
+      "product": "LAP",
+      "rate": 0.0003,
+      "loans": 6226,
+      "foreclosed": 2
+    },
+    {
+      "product": "STHL",
+      "rate": 0.1105,
+      "loans": 7268,
+      "foreclosed": 803
+    },
+    {
+      "product": "STLAP",
+      "rate": 0.0,
+      "loans": 3036,
+      "foreclosed": 0
+    }
+  ],
+  "leak_field_auc": 0.8829567211803878,
+  "gap_auc": 0.9311468228198491,
+  "gap_median_foreclosed": 22.8,
+  "gap_median_live": 0.1,
+  "hl_auc_set_b": 0.96438127090301,
+  "second_field_auc": 0.7057967832244607,
+  "month12_rate": 0.009866473722291652,
+  "results": {
+    "A. Naive (leak included) | Logistic regression": {
+      "n": 6671,
+      "event_rate": 0.08979163543696597,
+      "auc": 0.9894559663558721,
+      "gini": 0.9789119327117441,
+      "ks": 0.9180048103888563,
+      "ks_threshold": 0.35182122766342344,
+      "pr_auc": 0.8735829219876057,
+      "brier": 0.02964749591299765
+    },
+    "A. Naive (leak included) | LightGBM": {
+      "n": 6671,
+      "event_rate": 0.08979163543696597,
+      "auc": 0.9950158476688199,
+      "gini": 0.9900316953376398,
+      "ks": 0.957688318915364,
+      "ks_threshold": 0.1935033865421112,
+      "pr_auc": 0.9606389093829645,
+      "brier": 0.013022045323428127
+    },
+    "B. Leak removed | Logistic regression": {
+      "n": 6671,
+      "event_rate": 0.08979163543696597,
+      "auc": 0.9585084715192866,
+      "gini": 0.9170169430385733,
+      "ks": 0.7698178342912321,
+      "ks_threshold": 0.49367794171325485,
+      "pr_auc": 0.7209125314265848,
+      "brier": 0.08699380628880522
+    },
+    "B. Leak removed | LightGBM": {
+      "n": 6671,
+      "event_rate": 0.08979163543696597,
+      "auc": 0.9814565228388993,
+      "gini": 0.9629130456777986,
+      "ks": 0.8657734894125254,
+      "ks_threshold": 0.3496413822262785,
+      "pr_auc": 0.8917433929626684,
+      "brier": 0.032470335834702484
+    },
+    "C. Strict (suspect fields removed) | Logistic regression": {
+      "n": 6671,
+      "event_rate": 0.08979163543696597,
+      "auc": 0.9578277146143881,
+      "gini": 0.9156554292287762,
+      "ks": 0.7680826740219207,
+      "ks_threshold": 0.4088033865220777,
+      "pr_auc": 0.7189212179727531,
+      "brier": 0.08781660101578802
+    },
+    "C. Strict (suspect fields removed) | LightGBM": {
+      "n": 6671,
+      "event_rate": 0.08979163543696597,
+      "auc": 0.9809459551602253,
+      "gini": 0.9618919103204506,
+      "ks": 0.8664616697570171,
+      "ks_threshold": 0.41357766276461194,
+      "pr_auc": 0.8835186012079081,
+      "brier": 0.03316756705537074
+    },
+    "Baseline | Product only": {
+      "n": 6671,
+      "event_rate": 0.08979163543696597,
+      "auc": 0.8233261243486619,
+      "gini": 0.6466522486973239,
+      "ks": 0.5075532123147715,
+      "ks_threshold": 0.11168032786885246,
+      "pr_auc": 0.23433898783447374,
+      "brier": 0.07105672253352165
+    }
+  },
+  "cv_auc_set_b": 0.9847091512672267,
+  "top_decile_rate": 0.7766116941529235,
+  "top_decile_lift": 8.649042757419286,
+  "top2_capture": 0.9549248747913188,
+  "campaign": [
+    {
+      "contact_share": 0.05,
+      "customers_contacted": 333,
+      "foreclosures_reached": 321,
+      "hit_rate": 0.964,
+      "share_of_all_foreclosures": 0.5359
+    },
+    {
+      "contact_share": 0.1,
+      "customers_contacted": 667,
+      "foreclosures_reached": 518,
+      "hit_rate": 0.7766,
+      "share_of_all_foreclosures": 0.8648
+    },
+    {
+      "contact_share": 0.2,
+      "customers_contacted": 1334,
+      "foreclosures_reached": 572,
+      "hit_rate": 0.4288,
+      "share_of_all_foreclosures": 0.9549
+    },
+    {
+      "contact_share": 0.3,
+      "customers_contacted": 2001,
+      "foreclosures_reached": 589,
+      "hit_rate": 0.2944,
+      "share_of_all_foreclosures": 0.9833
+    }
+  ],
+  "top_drivers": {
+    "product": 0.2707,
+    "mob": 0.0085,
+    "min_emi_amount": 0.0074,
+    "diff_current_interest_rate_max_min": 0.0065,
+    "current_interest_rate_max": 0.0048
+  }
+}

@@ -1,0 +1,13 @@
+,auc_drop
+completed_tenure,0.0013
+net_ltv,0.0014
+current_interest_rate,0.0016
+last_receipt_amount,0.0018
+paid_interest,0.0022
+orignal_interest_rate,0.0026
+current_interest_rate_changes,0.0035
+current_interest_rate_max,0.0048
+diff_current_interest_rate_max_min,0.0065
+min_emi_amount,0.0074
+mob,0.0085
+product,0.2707

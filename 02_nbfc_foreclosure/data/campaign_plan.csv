@@ -1,0 +1,5 @@
+contact_share,customers_contacted,foreclosures_reached,hit_rate,share_of_all_foreclosures
+0.05,333,321,0.964,0.536
+0.1,667,518,0.777,0.865
+0.2,1334,572,0.429,0.955
+0.3,2001,589,0.294,0.983
