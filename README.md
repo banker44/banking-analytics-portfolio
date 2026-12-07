@@ -29,7 +29,7 @@ I spent 23 years running banking operations at ICICI Bank and YES Bank, most rec
 ## Run it
 
 ```bash
-git clone <this repository>
+git clone https://github.com/banker44/banking-analytics-portfolio.git
 cd banking-analytics-portfolio
 pip install -r requirements.txt
 cd 03_fraud_mule_detection
