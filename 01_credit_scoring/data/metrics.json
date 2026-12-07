@@ -1,0 +1,99 @@
+{
+  "rows": 4454,
+  "bad_rate": 0.2815446789402784,
+  "n_train": 3117,
+  "n_test": 1337,
+  "models": {
+    "Logistic regression": {
+      "cv_auc_mean": 0.8311424312918426,
+      "cv_auc_std": 0.012950423042754174,
+      "n": 1337,
+      "event_rate": 0.281226626776365,
+      "auc": 0.8511717625700178,
+      "gini": 0.7023435251400356,
+      "ks": 0.5677873226027852,
+      "ks_threshold": 0.28486437133507614,
+      "pr_auc": 0.7081197529365371,
+      "brier": 0.1315506884551222
+    },
+    "Gradient boosting": {
+      "cv_auc_mean": 0.8387646130161185,
+      "cv_auc_std": 0.017063285728956434,
+      "n": 1337,
+      "event_rate": 0.281226626776365,
+      "auc": 0.8547224743728828,
+      "gini": 0.7094449487457657,
+      "ks": 0.5612034228529679,
+      "ks_threshold": 0.21523530561695392,
+      "pr_auc": 0.7053761760018465,
+      "brier": 0.1324176144254753
+    }
+  },
+  "psi_train_test": 0.007605533882309719,
+  "top_decile_bad_rate": 0.8208955223880597,
+  "top_decile_lift": 2.918982216576691,
+  "top3_decile_capture": 0.6888297872340425,
+  "iv_top3": {
+    "Seniority": 0.477,
+    "surplus": 0.4,
+    "Income": 0.376
+  },
+  "cutoff_table": [
+    {
+      "cutoff": 440,
+      "approval_rate": 0.9559,
+      "bad_rate_approved": 0.2527,
+      "bads_avoided": 0.141,
+      "goods_declined": 0.0062
+    },
+    {
+      "cutoff": 460,
+      "approval_rate": 0.9035,
+      "bad_rate_approved": 0.2227,
+      "bads_avoided": 0.2846,
+      "goods_declined": 0.0229
+    },
+    {
+      "cutoff": 480,
+      "approval_rate": 0.8265,
+      "bad_rate_approved": 0.1765,
+      "bads_avoided": 0.4814,
+      "goods_declined": 0.0531
+    },
+    {
+      "cutoff": 500,
+      "approval_rate": 0.7016,
+      "bad_rate_approved": 0.1247,
+      "bads_avoided": 0.6888,
+      "goods_declined": 0.1457
+    },
+    {
+      "cutoff": 520,
+      "approval_rate": 0.555,
+      "bad_rate_approved": 0.0822,
+      "bads_avoided": 0.8378,
+      "goods_declined": 0.2914
+    },
+    {
+      "cutoff": 540,
+      "approval_rate": 0.374,
+      "bad_rate_approved": 0.062,
+      "bads_avoided": 0.9176,
+      "goods_declined": 0.512
+    },
+    {
+      "cutoff": 560,
+      "approval_rate": 0.2311,
+      "bad_rate_approved": 0.0421,
+      "bads_avoided": 0.9654,
+      "goods_declined": 0.692
+    },
+    {
+      "cutoff": 580,
+      "approval_rate": 0.1182,
+      "bad_rate_approved": 0.019,
+      "bads_avoided": 0.992,
+      "goods_declined": 0.8387
+    }
+  ]
+}
