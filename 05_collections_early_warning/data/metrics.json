@@ -1,0 +1,119 @@
+{
+  "loans": 12000,
+  "months": 16,
+  "train_rows": 78985,
+  "test_rows": 33613,
+  "train_roll_rate": 0.016344875609292903,
+  "test_roll_rate": 0.01692797429565942,
+  "models": {
+    "Current DPD only (baseline)": {
+      "n": 33613,
+      "event_rate": 0.01692797429565942,
+      "auc": 0.9254344582682428,
+      "gini": 0.8508689165364856,
+      "ks": 0.7095245961660748,
+      "ks_threshold": 0.3871290322580645,
+      "pr_auc": 0.19310221376022757,
+      "brier": NaN
+    },
+    "Logistic regression": {
+      "n": 33613,
+      "event_rate": 0.01692797429565942,
+      "auc": 0.9557350597562945,
+      "gini": 0.9114701195125889,
+      "ks": 0.7845155173620559,
+      "ks_threshold": 0.014608340773750514,
+      "pr_auc": 0.3324034838080129,
+      "brier": 0.013307019733858503
+    },
+    "LightGBM": {
+      "n": 33613,
+      "event_rate": 0.01692797429565942,
+      "auc": 0.9573145695498084,
+      "gini": 0.9146291390996169,
+      "ks": 0.7949807137907831,
+      "ks_threshold": 0.010822114755471813,
+      "pr_auc": 0.32666511390707376,
+      "brier": 0.01336064504970125
+    }
+  },
+  "best": "Logistic regression",
+  "roll_from_1_29_to_30plus": 0.0369852971687022,
+  "roll_from_current_to_30plus": 0.000201765447667087,
+  "capacity": [
+    {
+      "work_share": 0.05,
+      "accounts_per_month": 560,
+      "Current DPD only (baseline)": 0.5149,
+      "Logistic regression": 0.6837,
+      "LightGBM": 0.6661
+    },
+    {
+      "work_share": 0.1,
+      "accounts_per_month": 1120,
+      "Current DPD only (baseline)": 0.7012,
+      "Logistic regression": 0.8401,
+      "LightGBM": 0.8559
+    },
+    {
+      "work_share": 0.2,
+      "accounts_per_month": 2240,
+      "Current DPD only (baseline)": 0.8963,
+      "Logistic regression": 0.9561,
+      "LightGBM": 0.9613
+    },
+    {
+      "work_share": 0.3,
+      "accounts_per_month": 3361,
+      "Current DPD only (baseline)": 0.9666,
+      "Logistic regression": 0.9859,
+      "LightGBM": 0.9842
+    }
+  ],
+  "top_decile_rate": 0.1421772754312909,
+  "top_decile_lift": 8.398953882376064,
+  "auc_by_month": {
+    "13": 0.9503,
+    "14": 0.9531,
+    "15": 0.9632
+  },
+  "score_psi": 0.00028757662957548094,
+  "bands": [
+    {
+      "index": "Low",
+      "accounts": 23663,
+      "roll_rate": 0.0003,
+      "share_of_rollers": 0.0141,
+      "share_of_accounts": 0.704
+    },
+    {
+      "index": "Watch",
+      "accounts": 6633,
+      "roll_rate": 0.0127,
+      "share_of_rollers": 0.1476,
+      "share_of_accounts": 0.1973
+    },
+    {
+      "index": "High",
+      "accounts": 2339,
+      "roll_rate": 0.0791,
+      "share_of_rollers": 0.3251,
+      "share_of_accounts": 0.0696
+    },
+    {
+      "index": "Critical",
+      "accounts": 978,
+      "roll_rate": 0.2986,
+      "share_of_rollers": 0.5132,
+      "share_of_accounts": 0.0291
+    }
+  ],
+  "top_features": {
+    "dpd": 0.4213,
+    "dpd_trend": 0.1447,
+    "avg_paid_ratio_3m": 0.0693,
+    "paid_ratio": 0.0557,
+    "avg_dpd_6m": 0.0493,
+    "bounces_3m": 0.0487
+  }
+}

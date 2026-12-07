@@ -1,0 +1,5 @@
+work_share,accounts_per_month,Current DPD only (baseline),Logistic regression,LightGBM
+0.05,560,0.515,0.684,0.666
+0.1,1120,0.701,0.84,0.856
+0.2,2240,0.896,0.956,0.961
+0.3,3361,0.967,0.986,0.984
