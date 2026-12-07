@@ -1,0 +1,60 @@
+{
+  "atms": 40,
+  "days": 669,
+  "total_crore": 1664.1525100000001,
+  "train_rows": 21800,
+  "test_rows": 3600,
+  "accuracy": {
+    "Same weekday last week": {
+      "WAPE %": 26.199,
+      "MAE (Rs lakh)": 1.641,
+      "Bias %": 0.536
+    },
+    "Last 4 same weekdays": {
+      "WAPE %": 19.783,
+      "MAE (Rs lakh)": 1.239,
+      "Bias %": 0.153
+    },
+    "LightGBM": {
+      "WAPE %": 14.535,
+      "MAE (Rs lakh)": 0.911,
+      "Bias %": -1.974
+    }
+  },
+  "accuracy_excl_outage": {
+    "Same weekday last week": {
+      "WAPE %": 25.382,
+      "MAE (Rs lakh)": 1.602,
+      "Bias %": -0.294
+    },
+    "Last 4 same weekdays": {
+      "WAPE %": 18.974,
+      "MAE (Rs lakh)": 1.198,
+      "Bias %": -0.68
+    },
+    "LightGBM": {
+      "WAPE %": 13.768,
+      "MAE (Rs lakh)": 0.869,
+      "Bias %": -2.761
+    }
+  },
+  "atms_model_better": 40,
+  "target_cashout_pct": 2.0,
+  "flat_at_target": {
+    "dial": 1.4,
+    "cashout_day_pct": 1.556,
+    "avg_idle_lakh_per_atm": 13.783,
+    "unmet_demand_pct": 0.73
+  },
+  "forecast_at_target": {
+    "dial": 2.0,
+    "cashout_day_pct": 1.611,
+    "avg_idle_lakh_per_atm": 9.899,
+    "unmet_demand_pct": 0.362
+  },
+  "idle_saving_lakh": 155.34478813195378,
+  "idle_saving_pct": 28.177605129844995,
+  "annual_funding_saving_lakh": 10.874135169236766,
+  "funding_rate": 0.07,
+  "forecast_curve_dominates": true
+}
