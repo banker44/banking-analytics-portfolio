@@ -1,0 +1,117 @@
+{
+  "accounts": 12000,
+  "transactions": 803452,
+  "mule_rate": 0.019833333333333335,
+  "n_test": 3600,
+  "test_mules": 71,
+  "rules": {
+    "alerts": 242,
+    "true_mules": 54,
+    "precision": 0.2231404958677686,
+    "recall": 0.7605633802816901
+  },
+  "model_same_budget": {
+    "alerts": 242,
+    "true_mules": 69,
+    "precision": 0.28512396694214875,
+    "recall": 0.971830985915493
+  },
+  "models": {
+    "Logistic regression": {
+      "cv_pr_auc": 0.30803181275244484,
+      "n": 3600,
+      "event_rate": 0.01972222222222222,
+      "auc": 0.9358195075810488,
+      "gini": 0.8716390151620976,
+      "ks": 0.7917456567115929,
+      "ks_threshold": 0.5340895794277547,
+      "pr_auc": 0.25091976006862504,
+      "brier": 0.09990379691177069
+    },
+    "LightGBM": {
+      "cv_pr_auc": 0.8328102051628543,
+      "n": 3600,
+      "event_rate": 0.01972222222222222,
+      "auc": 0.9900382744184004,
+      "gini": 0.9800765488368008,
+      "ks": 0.9407444953084901,
+      "ks_threshold": 0.04681066204961045,
+      "pr_auc": 0.8533362848569178,
+      "brier": 0.006622582244141023
+    }
+  },
+  "alert_budget": [
+    {
+      "alerts": 25,
+      "mules_found": 24,
+      "precision": 0.96,
+      "recall": 0.338
+    },
+    {
+      "alerts": 50,
+      "mules_found": 44,
+      "precision": 0.88,
+      "recall": 0.6197
+    },
+    {
+      "alerts": 75,
+      "mules_found": 55,
+      "precision": 0.7333,
+      "recall": 0.7746
+    },
+    {
+      "alerts": 100,
+      "mules_found": 62,
+      "precision": 0.62,
+      "recall": 0.8732
+    },
+    {
+      "alerts": 150,
+      "mules_found": 68,
+      "precision": 0.4533,
+      "recall": 0.9577
+    },
+    {
+      "alerts": 200,
+      "mules_found": 68,
+      "precision": 0.34,
+      "recall": 0.9577
+    }
+  ],
+  "by_style": [
+    {
+      "mule_style": "pass_through",
+      "mules": 52,
+      "rules_caught": 41,
+      "model_caught": 51,
+      "rules_recall": 0.788,
+      "model_recall": 0.981
+    },
+    {
+      "mule_style": "dormant_burst",
+      "mules": 11,
+      "rules_caught": 9,
+      "model_caught": 11,
+      "rules_recall": 0.818,
+      "model_recall": 1.0
+    },
+    {
+      "mule_style": "low_and_slow",
+      "mules": 8,
+      "rules_caught": 4,
+      "model_caught": 7,
+      "rules_recall": 0.5,
+      "model_recall": 0.875
+    }
+  ],
+  "top_features": {
+    "account_age_days": 0.2637,
+    "unique_senders": 0.2031,
+    "turnover_per_txn": 0.1496,
+    "night_share": 0.0776,
+    "sender_per_credit": 0.0524,
+    "top_receiver_share": 0.051,
+    "pass_through_ratio": 0.0356,
+    "credit_amt": 0.0335
+  }
+}
